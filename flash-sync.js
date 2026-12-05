@@ -1,6 +1,6 @@
 (()=>{
   "use strict";
-  const KEYS=["flash-known","flash-important","flash-test-error-log","flash-test-performance","flash-routine-part4-pending","flash-routine-part4-last-correct","flash-card-edits","flash-deleted-cards","flash-category-selection","flash-category-selection-version","flash-test-recent-only","flash-subject","flash-theme"];
+  const KEYS=["flash-known","flash-important","flash-test-error-log","flash-test-performance","flash-routine-part4-pending","flash-routine-part4-last-correct","flash-card-edits","flash-deleted-cards","flash-category-selection","flash-category-selection-version","flash-test-recent-only","flash-subject","flash-theme","c1-writing-errors-v1"];
   const BASE="flash-sync-base-box-v1",PASS="flash-sync-passphrase-v1",COLLECTION="flashcardProgressV1";
   const $=id=>document.getElementById(id),enc=new TextEncoder(),dec=new TextDecoder();
   let sdk=null,auth=null,db=null,user=null,unsubscribe=null,phrase="",baseBox=null,lastRemoteBox=null,queued=false,applying=false,conflictBox=null,ready=false;
